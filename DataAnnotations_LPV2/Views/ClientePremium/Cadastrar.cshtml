@@ -1,0 +1,75 @@
+﻿@model ClientePremiumViewModel
+
+<div class="card shadow">
+    <div class="card-header bg-primary text-white">
+        <h4 class="mb-0">Cadastro de Cliente Premium</h4>
+    </div>
+
+    <div class="card-body">
+        <form asp-action="Cadastrar" method="post">
+
+            <div class="mb-3">
+                <label asp-for="NomeCompleto" class="form-label"></label>
+                <input asp-for="NomeCompleto" class="form-control" placeholder="Ex: Maria de Souza" />
+                <span asp-validation-for="NomeCompleto" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DataNascimento" class="form-label"></label>
+                <input asp-for="DataNascimento" class="form-control" type="date" />
+                <span asp-validation-for="DataNascimento" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Cpf" class="form-label"></label>
+                <input asp-for="Cpf" class="form-control" placeholder="000.000.000-00" />
+                <span asp-validation-for="Cpf" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="TelefoneCelular" class="form-label"></label>
+                <input asp-for="TelefoneCelular" class="form-control" placeholder="(00) 00000-0000" />
+                <span asp-validation-for="TelefoneCelular" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="UrlPerfilLinkedIn" class="form-label"></label>
+                <input asp-for="UrlPerfilLinkedIn" class="form-control" placeholder="https://linkedin.com/in/seu-perfil" />
+                <span asp-validation-for="UrlPerfilLinkedIn" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="RendaMensal" class="form-label"></label>
+                <input asp-for="RendaMensal" class="form-control" type="number" step="0.01" />
+                <span asp-validation-for="RendaMensal" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="NumeroCartaoCredito" class="form-label"></label>
+                <input asp-for="NumeroCartaoCredito" class="form-control" placeholder="0000 0000 0000 0000" />
+                <span asp-validation-for="NumeroCartaoCredito" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="SenhaAcesso" class="form-label"></label>
+                <input asp-for="SenhaAcesso" class="form-control" />
+                <span asp-validation-for="SenhaAcesso" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ConfirmarSenhaAcesso" class="form-label"></label>
+                <input asp-for="ConfirmarSenhaAcesso" class="form-control" />
+                <span asp-validation-for="ConfirmarSenhaAcesso" class="text-danger"></span>
+            </div>
+
+            <div class="d-grid">
+                <button class="btn btn-success" type="submit">Cadastrar Cliente</button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
